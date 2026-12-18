@@ -1,0 +1,86 @@
+# **Set 3 – Retail Pricing Engine Repository**
+
+## **Short Summary Notes – Git & GitHub**
+
+### **1. Fork, Clone & Upstream**
+
+- **Fork:** Creates a copy of another repository in your GitHub account.
+- **Clone:** Downloads a repository to your local system.
+- **Upstream:** Connects your fork to the original repository.
+- **Fetch:** Downloads remote changes.
+- **Merge:** Combines changes from branches.
+
+### **2. Branching & Pull Request**
+
+- **Branch:** Independent development workspace.
+- **Commit:** Saves changes locally.
+- **Push:** Uploads commits to remote repository.
+- **Pull Request:** Requests to merge changes into another branch.
+
+```
+git checkout -b feature/festive-discount
+git add .
+git commit -m "Add festive discount"
+git push origin feature/festive-discount
+```
+
+### **3. Code Review**
+
+Review code based on four criteria:
+
+- Correctness – Expected output.
+- Testing – Test cases.
+- Security – Input validation.
+- Readability – Clean code.
+
+**Review outcomes:** Approve, Request Changes, Comment.
+
+### **4. Merge Conflict**
+
+- Occurs when Git cannot automatically combine changes.
+- Usually happens when developers modify the same lines.
+- Resolve manually, remove conflict markers and commit.
+
+```
+git status
+git add .
+git commit -m "Resolve merge conflict"
+```
+
+### **5. Important Git Commands**
+
+| Command           | Purpose                               |
+| ----------------- | ------------------------------------- |
+| `git stash`       | Temporarily save changes              |
+| `git stash pop`   | Restore saved changes                 |
+| `git cherry-pick` | Apply a specific commit               |
+| `git bisect`      | Find the commit that introduced a bug |
+| `git log`         | View commit history                   |
+| `git diff`        | Compare changes                       |
+| `git remote -v`   | View remote repositories              |
+
+**Git Bisect:** Uses binary search to identify the bug-introducing commit.
+
+### **6. GitFlow vs Trunk-Based Development**
+
+| GitFlow                   | Trunk-Based          |
+| ------------------------- | -------------------- |
+| Multiple branches         | Shared main branch   |
+| Complex workflow          | Simple workflow      |
+| Less frequent integration | Frequent integration |
+| More merge overhead       | Less merge overhead  |
+
+**Recommendation:** Trunk-Based Development is better for weekly releases because it supports frequent integration, faster delivery and keeps the main branch deployable.
+
+## **Quick Revision – 10 Important Terms**
+
+1. Git – Version control system.
+2. GitHub – Repository hosting platform.
+3. Fork – Copy a repository.
+4. Clone – Download repository.
+5. Branch – Independent development line.
+6. Commit – Save changes.
+7. Push – Upload changes.
+8. Pull Request – Request to merge changes.
+9. Stash – Temporarily save changes.
+10. Bisect – Find the commit that introduced a bug.
